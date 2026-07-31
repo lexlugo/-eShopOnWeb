@@ -9,7 +9,7 @@ env:
   LOCATION: centralus
   TEMPLATE-FILE: infra/webapp.bicep
   SUBSCRIPTION-ID: 61f5efff-97e9-4410-876a-2965df5aefbf
-  WEBAPP-NAME: eshoponweb-webapp-lexlugo
+  WEBAPP-NAME: eshoponweb-webapp-LUGO
 
 jobs:
   #Build, test and publish .net web project in repository
